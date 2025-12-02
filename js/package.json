@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/Stwissel/http-chunked#readme",
   "dependencies": {
-    "express": "^4.18.2",
+    "express": "^4.22.0",
     "uuid": "^9.0.0"
   }
 }
